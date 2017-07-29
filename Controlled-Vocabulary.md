@@ -34,7 +34,7 @@ Our controlled vocabulary is used to help increase browse and search capabilitie
 
 In order to link objects from the collection to specific characters or films, the following local elements were developed:
 
-relatedCharacter
-relatedMovie
-actorName
-characterName
+* relatedCharacter
+* relatedMovie
+* actorName
+* characterName
