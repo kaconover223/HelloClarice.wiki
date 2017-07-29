@@ -1,8 +1,15 @@
-Controlled Vocabularies used include, VIAF (Virtual International Authority File), Library of Congress Subject Headings, and our own local controlled vocabulary.  
+Vocabularies are used as data value standards during cataloging to establish bibliographic control over the terms and names used. A controlled vocabulary creates an authority of preferred term usage for people, places, and things. Utilizing a controlled list of terms can increase search retrieval accuracy and connect more easily to other linked data. Controlled Vocabularies used include, VIAF (Virtual International Authority File), Library of Congress Subject Headings, ISO 8601, Art and Architecture Thesaurus, and our own local controlled vocabulary.   
 
 VIAF is an OCLC service built in cooperation with national libraries and other partners that virtually combines multiple name authority files into a single name authority service.
 
-The Library of Congress Subject Headings (LCSH) comprise a thesaurus (in the information science sense, a controlled vocabulary) of subject headings, maintained by the United States Library of Congress, for use in bibliographic records.
+The Library of Congress Subject Headings comprise a thesaurus/controlled vocabulary of subject headings, maintained by the United States Library of Congress, for use in bibliographic records.
+
+The ISO (International Organization for Standardization) date format is a standard way to express a numeric calendar date that eliminates ambiguity. ISO 8601 provides a standard cross-national approach that expresses a date as the year first, followed by month, and then day with each one separated by a hyphen. Numbers that are less than 10 are to be preceded by a leading zero. 
+
+The purpose of the AAT (Art and Architecture Thesaurus) is to establish a structured vocabulary to be used to increase access to information that relates to art, architecture, and material culture.  
+
+Our local controlled vocabulary is used to help increase browse and search capabilities. The terms used are specific to this collection and are likely to be utilized by users when perusing collection items.  
+
 
 **A list of our locally controlled terms:**
 
