@@ -8,8 +8,7 @@ The ISO (International Organization for Standardization) date format is a standa
 
 The purpose of the AAT (Art and Architecture Thesaurus) is to establish a structured vocabulary to be used to increase access to information that relates to art, architecture, and material culture.  
 
-Our local controlled vocabulary is used to help increase browse and search capabilities. The terms used are specific to this collection and are likely to be utilized by users when perusing collection items.  
-
+Our controlled vocabulary is used to help increase browse and search capabilities. The terms used are specific to this collection and are likely to be utilized by users when perusing collection items.  The terms selected are related to character names and take into consideration the numerous ways to which characters are referred throughout the films.  This also assists users in linking various characters to specific films or story lines.
 
 **A list of our locally controlled terms:**
 
@@ -32,3 +31,10 @@ Our local controlled vocabulary is used to help increase browse and search capab
 - Buffalo Bill's House
 - Lloyd House
 - Entomologist Office
+
+In order to link objects from the collection to specific characters or films, the following local elements were developed:
+
+relatedCharacter
+relatedActor
+actorName
+characterName
