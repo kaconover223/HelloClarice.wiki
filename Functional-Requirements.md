@@ -1,6 +1,9 @@
 Functional Requirements
 
 Search fields:
+* Title
+* Name
+* Type of Resource
 
 Title
 Name
