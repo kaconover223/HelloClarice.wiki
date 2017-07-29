@@ -19,8 +19,8 @@ Our local controlled vocabulary is used to help increase browse and search capab
 - Clarice Starling
     - Agent Starling
 - Buffalo Bill
-    - Jame Gume
-    - Jame “Buffalo Bill” Gume
+    - Jame Gumb
+    - Jame “Buffalo Bill” Gumb
     - “Jack Gordon” - alias
     - “John Grant” – alias
 - Jack Crawford
