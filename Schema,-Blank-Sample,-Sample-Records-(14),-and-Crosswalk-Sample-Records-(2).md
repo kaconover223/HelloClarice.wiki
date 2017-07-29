@@ -12,7 +12,7 @@ Sample Records
 
 * [Precious Schema 4 - Skin Suit Fan Art](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/PreciousSchema_Number4_FanArtSkinSuit.xml)
 
-* Precious Schema 5 - Lecter Fan Art](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/PreciousSchema_Number5_FanArtLecter.xml)
+* [Precious Schema 5 - Lecter Fan Art](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/PreciousSchema_Number5_FanArtLecter.xml)
 
 * [Precious Schema 6 - Museum Shooting Location](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/PreciousSchema_Number6_FilmingLocationMuseum.xml)
 
