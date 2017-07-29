@@ -31,3 +31,8 @@ Sample Records
 * [Precious Schema 13 - DVD](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/PreciousSchema_Number13_DVD.xml)
 
 * [Precious Schema 14 - Museum Shooting Location (2)](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/PreciousSchema_Number14_FilmingLocationMuseum(2).xml)
+
+Crosswalk Sample Records
+* [DC Crosswalk - Precious Schema 3 - Skin Suit](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/DCCrosswalk_PreciousSchema_Number3_SkinSuitProp.xml)
+
+* [DC Crosswalk - Precious Schema 6 - Museum Shooting Location](https://raw.githubusercontent.com/kaconover223/HelloClarice/master/DCCrosswalk_PreciousSchema_Number6_FilmingLocationMuseum.xml)
